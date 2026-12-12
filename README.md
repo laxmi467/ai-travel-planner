@@ -1,42 +1,22 @@
 AI Travel Itinerary Planner
 
-A full-stack web application that generates personalized, day-by-day travel itineraries powered by AI. Users can customize trips by destination, duration, budget tier, travel style, group size, and interests, regenerate individual days on demand, and securely save itineraries to their personal dashboard.
+A full-stack AI-powered travel planning web application that generates personalized, day-by-day travel itineraries tailored to a user's destination, trip duration, budget tier, travel style, group size, and personal interests.
+Live Demo: https://ai-travel-planner-bay-nine.vercel.app
 
-Live Demo
+Features
 
-• Live Frontend (Vercel): https://ai-travel-planner-bay-nine.vercel.app
-• Live Backend API (Render): https://ai-travel-planner-7ehi.onrender.com
-(Note: The backend runs on Render's free tier, so the first request after 15 minutes of inactivity may take ~30 seconds to wake up the server.)
-
-Key Features
-
-• User Authentication: Secure sign-up and sign-in powered by Supabase Auth.
-• Smart Trip Builder: Generates tailored 1–10 day itineraries based on destination, budget tier, travel style, group size, and selected interests (Food, Sightseeing, Culture, Adventure, Relaxation, Shopping, Nightlife).
-• Single-Day Regeneration: Customize or refresh any individual day of an itinerary with specific instructions without losing the rest of the plan.
-• Cost & Accommodation Estimates: Displays estimated total trip cost, daily cost breakdowns, local transport suggestions, dining recommendations, and stay options.
-• Cloud Trip Management: Save, view, and delete itineraries in a PostgreSQL database protected by Supabase Row-Level Security (RLS).
+• Smart AI Itinerary Generation: Generates structured multi-day plans including daily themes, morning/afternoon/evening activities, local transport tips, dining recommendations, accommodation suggestions, and estimated costs.
+• Single-Day Customization: Regenerate any individual day of an itinerary with custom instructions without losing the rest of your trip plan.
+• User Authentication: Secure sign-up, login, and session management powered by Supabase Auth.
+• Cloud Trip Storage: Save, view, and delete personalized itineraries in a PostgreSQL database protected by Row-Level Security (RLS).
+• Responsive Dashboard: Clean, modern interface built with React and Vite.
 
 Tech Stack
 
-
-Frontend
-
-• React (Vite)
-• Axios
-• Lucide React Icons
-• Supabase JS Client
-• Hosted on Vercel
-
-Backend
-
-• Python 3 & FastAPI
-• Groq LLM API (via HTTPX)
-• Pydantic & Python-Dotenv
-• Hosted on Render
-
-Database & Authentication
-
-• Supabase (PostgreSQL + Authentication + Row-Level Security)
+• Frontend: React, Vite, Axios, Lucide React, CSS3 (Hosted on Vercel)
+• Backend: Python, FastAPI, Uvicorn, Pydantic, HTTPX (Hosted on Render)
+• AI Engine: Groq LLM API (Llama 3)
+• Database & Auth: Supabase (PostgreSQL + Authentication)
 
 Project Structure
 
@@ -53,16 +33,13 @@ git clone https://github.com/laxmi467/ai-travel-planner.git
 cd ai-travel-planner
 Use code with caution.
 
-2. Backend Setup
+2. Backend Setup (FastAPI)
 
 bash
 cd backend
 python -m venv venv
-# On Windows:
-venv\Scripts\activate
-# On macOS/Linux:
-# source venv/bin/activate
-
+# Windows: venv\Scripts\activate
+# macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
 Use code with caution.
 Create a .env file inside backend/ with your credentials:
@@ -76,23 +53,35 @@ bash
 uvicorn main:app --reload
 Use code with caution.
 
-3. Frontend Setup
+3. Frontend Setup (React + Vite)
 
-Open a new terminal in the root folder:
+Open a new terminal and navigate to frontend/:
 bash
 cd frontend
 npm install
 Use code with caution.
-Create a .env file inside frontend/ with your Supabase credentials:
+Create a .env file inside frontend/:
 env
 VITE_SUPABASE_URL=your_supabase_project_url
 VITE_SUPABASE_ANON_KEY=your_supabase_publishable_key
 Use code with caution.
-Start the React development server:
+Start the development server:
 bash
 npm run dev
 Use code with caution.
 
+API Endpoints
+
+
+Method	Endpoint	Description
+GET
+	/	Health check endpoint
+POST
+	/generate-itinerary	Generates a full multi-day JSON itinerary from user preferences
+POST
+	/regenerate-day	Regenerates a single specified day based on custom user feedback
+
+
 Author
 
-Developed by Laxmi (GitHub: @laxmi467)
+Built by Laxmi (https://github.com/laxmi467)
