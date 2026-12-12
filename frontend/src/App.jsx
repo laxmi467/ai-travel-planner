@@ -4,7 +4,7 @@ import { supabase } from './supabaseClient'
 import { Plane, Sparkles, RefreshCw, Save, Trash2, LogOut, MapPin, DollarSign, Users } from 'lucide-react'
 import './App.css'
 
-const API_BASE = 'http://127.0.0.1:8000'
+const API_BASE = 'https://onrender.com'
 const INTEREST_OPTIONS = ['Food', 'Sightseeing', 'Culture', 'Adventure', 'Nature', 'Shopping', 'Relaxation', 'Nightlife']
 
 export default function App() {
