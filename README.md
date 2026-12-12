@@ -2,7 +2,7 @@
 
 A full-stack AI-powered travel planning web application that generates personalized, day-by-day travel itineraries tailored to a user's destination, trip duration, budget tier, travel style, group size, and personal interests.
 
-**Live Demo:** https://vercel.app
+**Live Demo:** [https://vercel.app](https://ai-travel-planner-bay-nine.vercel.app)
 
 ---
 
