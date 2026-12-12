@@ -1,10 +1,6 @@
 # ✈️ AI Travel Itinerary Planner
 ### *Turn any destination, budget, and travel style into a personalized day-by-day adventure in seconds.*
 
-[![Live Demo](https://shields.io)](https://vercel.app)
-[![Backend API](https://shields.io)](https://onrender.com)
-[![Database](https://shields.io)](https://supabase.com)
-[![AI Engine](https://shields.io)](https://groq.com)
 
 > **🚀 Try It Live:** **[https://vercel.app](https://vercel.app)**
 
