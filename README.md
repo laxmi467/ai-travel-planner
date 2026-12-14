@@ -2,7 +2,7 @@
 ### *Turn any destination, budget, and travel style into a personalized day-by-day adventure in seconds.*
 
 
-> **🚀 Try It Live:** **[https://vercel.app](https://vercel.app)**
+> **🚀 Try It Live:** **https://ai-travel-planner-bay-nine.vercel.app/**
 
 ---
 
